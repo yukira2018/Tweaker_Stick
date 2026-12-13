@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "left_click": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "minecraft:entity_type": "minecraft:interaction",
+          "minecraft:entity_tags": {
+            "all_of": [
+              "ts_block_select"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "left_click"
+    ]
+  ],
+  "rewards": {
+    "function": "ts_stick:click/left/run"
+  },
+  "sends_telemetry_event": false
+}

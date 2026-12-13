@@ -1,0 +1,8 @@
+$execute if block ~ ~ ~ #ts_stick:wall_signs[facing=north] run data modify storage ts_stick:pack_data players."$(UUID)".wall_signs.facing set value east
+$execute if block ~ ~ ~ #ts_stick:wall_signs[facing=east] run data modify storage ts_stick:pack_data players."$(UUID)".wall_signs.facing set value west
+$execute if block ~ ~ ~ #ts_stick:wall_signs[facing=west] run data modify storage ts_stick:pack_data players."$(UUID)".wall_signs.facing set value south
+$execute if block ~ ~ ~ #ts_stick:wall_signs[facing=south] run data modify storage ts_stick:pack_data players."$(UUID)".wall_signs.facing set value north
+
+$data modify storage ts_stick:pack_data players."$(UUID)".wall_signs.recent_state set from storage ts_stick:pack_data players."$(UUID)".wall_signs.facing
+
+$function ts_stick:process/set_block/wall_signs with storage ts_stick:pack_data players."$(UUID)".wall_signs

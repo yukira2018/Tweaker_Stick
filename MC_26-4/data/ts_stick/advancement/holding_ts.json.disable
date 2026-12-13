@@ -1,0 +1,30 @@
+{
+	"criteria": {
+		"has_item": {
+			"trigger": "minecraft:inventory_changed",
+			"conditions": {
+				"player": {
+					"type": "minecraft:player",
+					"slots": {
+						"weapon.mainhand": {
+							"items": "minecraft:stick",
+							"components": {
+								"minecraft:custom_data": {
+									"ts": "stick"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"requirements": [
+		[
+			"has_item"
+		]
+	],
+	"rewards": {
+		"function": "ts_stick:summon_interaction"
+	}
+}

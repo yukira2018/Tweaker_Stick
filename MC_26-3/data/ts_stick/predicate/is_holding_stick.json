@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:entity_type": "minecraft:player",
+    "minecraft:slots": {
+      "weapon.mainhand": {
+        "items": "minecraft:stick",
+        "predicates": {
+          "minecraft:custom_data": {
+            "tool": "ts_stick"
+          }
+        }
+      }
+    }
+  }
+}

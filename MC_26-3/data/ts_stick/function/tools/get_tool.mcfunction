@@ -1,0 +1,5 @@
+#give @s minecraft:stick[minecraft:custom_data={is_copy_mode:0b,version:"3.1",tool:"ts_stick"},minecraft:custom_name={text:"Tweaker Stick",color:"light_purple",bold:1b,italic:0b},minecraft:enchantment_glint_override=1b,minecraft:lore=[{text:"Left Click to Select BlockState",color:"white"},{text:"Right Click to SET BlockState",color:"white"},"Tool_version: v3.1"],minecraft:attribute_modifiers=[{type:"minecraft:entity_interaction_range",id:"entity_interaction_range",amount:4.5,operation:"add_value",slot:"mainhand",display:{type:"default"}}]]
+
+
+#version 3.0
+give @s minecraft:stick[minecraft:custom_data={data:[{tool_version:"v3.0",tag:"ts_stick"}]},minecraft:custom_name={text:"Tweaker Stick",color:"light_purple",bold:1b,italic:0b},minecraft:enchantment_glint_override=1b,minecraft:lore=[{text:"Left Click to Select BlockState",color:"white"},{text:"Right Click to SET BlockState",color:"white"},"Tool_version: v3.0"],minecraft:attribute_modifiers=[{type:"minecraft:entity_interaction_range",id:"entity_interaction_range",amount:4.5,operation:"add_value",slot:"mainhand",display:{type:"default"}}]]

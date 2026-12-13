@@ -1,0 +1,7 @@
+scoreboard players reset @s tweaker_stick_guide
+
+dialog show @s \
+{type:"minecraft:multi_action",title:{text:"Tweaker Stick Quick Guide",color:"yellow",bold:1b},body:{type:"minecraft:plain_message",contents:{text:"Currently under testing for future updates.",color:"red",italic:1b}},can_close_with_escape:1b,pause:0b,exit_action:{label:"Close"},columns:2,actions:[{label:"Usage",width:100,action:{type:"minecraft:show_dialog",dialog:{type:"minecraft:confirmation",title:"Tweaker Stick Tool Usage",body:[{type:"minecraft:plain_message",contents:{text:"",extra:[{text:"Left Click ",bold:1b},"to ",{text:"Select ",italic:1b},"a ",{text:"MODE / Block Properties",bold:1b}]}},{type:"minecraft:plain_message",contents:{text:"",extra:[{text:"Right Click ",bold:1b},"to ",{text:"Set ",italic:1b},"a ",{text:"Block State",bold:1b}]}}],inputs:[],can_close_with_escape:1b,pause:0b,yes:{label:"BACK",action:{type:"minecraft:run_command",command:"trigger tweaker_stick_guide"}},no:{label:"EXIT"}}}},{label:"Crafting Recipes",width:100,action:{type:"minecraft:show_dialog",dialog:{type:"minecraft:confirmation",title:"Tool Crafting Recipes",body:[{type:"minecraft:plain_message",contents:"Bellow are the list of the crafting recipes",width:500},{type:"minecraft:item",item:{id:"minecraft:stick"},description:"X1 Stick"},{type:"minecraft:item",item:{id:"minecraft:lapis_lazuli"},description:"x1 Lapis Lazuli"}],can_close_with_escape:1b,pause:0b,yes:{label:"BACK",action:{type:"minecraft:run_command",command:"trigger tweaker_stick_guide"}},no:{label:"EXIT"}}}}]}
+
+
+

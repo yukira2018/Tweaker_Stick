@@ -1,0 +1,6 @@
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[facing=north] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.facing set value "facing=north"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[facing=east] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.facing set value "facing=east"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[facing=west] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.facing set value "facing=west"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[facing=south] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.facing set value "facing=south"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[facing=up] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.facing set value "facing=up"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[facing=down] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.facing set value "facing=down"

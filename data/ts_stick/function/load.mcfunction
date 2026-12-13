@@ -1,0 +1,1 @@
+schedule function ts_stick:notice 3s

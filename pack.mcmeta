@@ -1,0 +1,38 @@
+{
+  "pack": {
+    "description": [
+      "Debug Stick for Survival Mode use | V3.9"
+    ],
+    "min_format": 88,
+    "max_format": 129
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "MC_26-4",
+        "min_format": 129,
+        "max_format": 129
+    },
+      {
+        "directory": "MC_26-3",
+        "min_format": 121,
+        "max_format": 121
+      },
+      {
+        "directory": "MC_26-2",
+        "min_format": 107,
+        "max_format": 107
+      },
+      {
+        "directory": "MC_26-1",
+        "min_format": 101,
+        "max_format": 101
+      },
+      {
+        "directory": "MC_1-21-9_-_1-21-11",
+        "min_format": 88,
+        "max_format": 99
+      }
+    ]
+  }
+}

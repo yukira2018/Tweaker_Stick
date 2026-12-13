@@ -1,0 +1,39 @@
+{
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:slots": {
+              "weapon.mainhand": {
+                "items": "minecraft:stick",
+                "components": {
+                  "minecraft:custom_data": {
+                    "data": [
+                      {
+                        "tool_version": "v3.0",
+                        "tag": "ts_stick"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_item"
+    ]
+  ],
+  "rewards": {
+    "function": "ts_stick:tips/view_selection"
+  },
+  "sends_telemetry_event": false
+}

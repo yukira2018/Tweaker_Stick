@@ -1,0 +1,2 @@
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[bottom=true] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.bottom set value "true"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[bottom=false] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.bottom set value "false"

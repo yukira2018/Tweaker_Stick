@@ -1,0 +1,1 @@
+$execute unless entity @p[nbt={UUID:$(UUID)}] run function ts_stick:raycast_v3/block_selected/kill_entities with entity @s data.owner

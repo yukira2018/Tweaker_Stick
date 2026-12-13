@@ -1,0 +1,3 @@
+tellraw @a {text:"Tweaker Stick Datapack failed to load\n ",color:"yellow",bold:0b}
+tellraw @a \
+{text:"Notice: ",extra:[{text:"\nOutdated Datapack: Tweaker Stick (Debug Stick) \nPack Version: V3.9 \nSupported Version: 1.21.9 - 26.4",bold:0b},{text:"\nDownload the latest updated version ",bold:0b},{text:"HERE",color:"blue",underlined:1b,click_event:{action:"open_url",url:"https://modrinth.com/datapack/tweaker-stick/versions"}}],color:"yellow",bold:1b}

@@ -1,0 +1,1 @@
+$kill @n[type=marker,nbt={data:{ts_owner:$(UUID)}}]

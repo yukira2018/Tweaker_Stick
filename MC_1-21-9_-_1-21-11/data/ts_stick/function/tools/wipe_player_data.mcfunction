@@ -1,0 +1,1 @@
+$data remove storage ts_stick:blockstatev3 "$(UUID)"

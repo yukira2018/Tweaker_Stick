@@ -1,0 +1,4 @@
+playsound minecraft:block.note_block.bell master @s
+tellraw @s {text:"TIPS:",color:"red",bold:1b}
+tellraw @s \
+{text:"You can toggle ",type:"text",extra:[{text:"Tweaker Stick's ",color:"yellow"},{text:"Selection View",color:"#67f9ef",italic:1b,underlined:1b,click_event:{action:"suggest_command",command:"/trigger selection_view"},hover_event:{action:"show_text",value:"/trigger selection_view"}}," using ",{text:"/trigger selection_view",color:"#67f9ef",click_event:{action:"suggest_command",command:"/trigger selection_view"},hover_event:{action:"show_text",value:"/trigger selection_view"}}," command. Enable by default"]}

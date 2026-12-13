@@ -1,0 +1,26 @@
+{
+  "condition": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "type": "minecraft:block_display",
+    "nbt": {
+      "Tags": [
+        "ts_block_select"
+      ]
+    },
+    "distance": {
+      "x": {
+        "min": 0,
+        "max": 0.5
+      },
+      "y": {
+        "min": 0,
+        "max": 0.5
+      },
+      "z": {
+        "min": 0,
+        "max": 0.5
+      }
+    }
+  }
+}

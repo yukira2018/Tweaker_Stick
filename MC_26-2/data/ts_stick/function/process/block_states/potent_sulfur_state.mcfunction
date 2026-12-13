@@ -1,0 +1,5 @@
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[potent_sulfur_state=dry] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.potent_sulfur_state set value "dry"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[potent_sulfur_state=wet] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.potent_sulfur_state set value "wet"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[potent_sulfur_state=dormant] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.potent_sulfur_state set value "dormant"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[potent_sulfur_state=erupting] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.potent_sulfur_state set value "erupting"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[potent_sulfur_state=continuous] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.potent_sulfur_state set value "continuous"

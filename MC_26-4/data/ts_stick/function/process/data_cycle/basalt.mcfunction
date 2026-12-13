@@ -1,0 +1,8 @@
+$execute if block ~ ~ ~ minecraft:basalt[axis=x] run data modify storage ts_stick:pack_data players."$(UUID)".basalt.axis set value y
+$execute if block ~ ~ ~ minecraft:basalt[axis=y] run data modify storage ts_stick:pack_data players."$(UUID)".basalt.axis set value z
+$execute if block ~ ~ ~ minecraft:basalt[axis=z] run data modify storage ts_stick:pack_data players."$(UUID)".basalt.axis set value x
+
+$data modify storage ts_stick:pack_data players."$(UUID)".basalt.recent_state_axis set from storage ts_stick:pack_data players."$(UUID)".basalt.axis
+
+$function ts_stick:process/set_block/basalt with storage ts_stick:pack_data players."$(UUID)".basalt
+

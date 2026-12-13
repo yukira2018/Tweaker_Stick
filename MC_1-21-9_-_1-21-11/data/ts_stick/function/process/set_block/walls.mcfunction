@@ -1,0 +1,33 @@
+$execute if block ~ ~ ~ minecraft:cobblestone_wall run setblock ~ ~ ~ minecraft:cobblestone_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:mossy_cobblestone_wall run setblock ~ ~ ~ minecraft:mossy_cobblestone_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:stone_brick_wall run setblock ~ ~ ~ minecraft:stone_brick_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:mossy_stone_brick_wall run setblock ~ ~ ~ minecraft:mossy_stone_brick_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:granite_wall run setblock ~ ~ ~ minecraft:granite_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:diorite_wall run setblock ~ ~ ~ minecraft:diorite_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:andesite_wall run setblock ~ ~ ~ minecraft:andesite_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:cobbled_deepslate_wall run setblock ~ ~ ~ minecraft:cobbled_deepslate_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:polished_deepslate_wall run setblock ~ ~ ~ minecraft:polished_deepslate_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:deepslate_brick_wall run setblock ~ ~ ~ minecraft:deepslate_brick_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:deepslate_tile_wall run setblock ~ ~ ~ minecraft:deepslate_tile_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:tuff_wall run setblock ~ ~ ~ minecraft:tuff_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:polished_tuff_wall run setblock ~ ~ ~ minecraft:polished_tuff_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:tuff_brick_wall run setblock ~ ~ ~ minecraft:tuff_brick_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:brick_wall run setblock ~ ~ ~ minecraft:brick_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:mud_brick_wall run setblock ~ ~ ~ minecraft:mud_brick_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:resin_brick_wall run setblock ~ ~ ~ minecraft:resin_brick_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:sandstone_wall run setblock ~ ~ ~ minecraft:sandstone_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:red_sandstone_wall run setblock ~ ~ ~ minecraft:red_sandstone_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:prismarine_wall run setblock ~ ~ ~ minecraft:prismarine_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:nether_brick_wall run setblock ~ ~ ~ minecraft:nether_brick_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:red_nether_brick_wall run setblock ~ ~ ~ minecraft:red_nether_brick_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:blackstone_wall run setblock ~ ~ ~ minecraft:blackstone_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:polished_blackstone_wall run setblock ~ ~ ~ minecraft:polished_blackstone_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:polished_blackstone_brick_wall run setblock ~ ~ ~ minecraft:polished_blackstone_brick_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+$execute if block ~ ~ ~ minecraft:end_stone_brick_wall run setblock ~ ~ ~ minecraft:end_stone_brick_wall[east=$(east),west=$(west),north=$(north),south=$(south),up=$(up),waterlogged=$(waterlogged)] strict
+
+$execute if score @s ts_walls matches 1 run title @s actionbar [{"text":"West = ","color":"white","bold":true},{"text":"$(west)","color":"white","bold":true}]
+$execute if score @s ts_walls matches 2 run title @s actionbar [{"text":"East = ","color":"white","bold":true},{"text":"$(east)","color":"white","bold":true}]
+$execute if score @s ts_walls matches 3 run title @s actionbar [{"text":"North = ","color":"white","bold":true},{"text":"$(north)","color":"white","bold":true}]
+$execute if score @s ts_walls matches 4 run title @s actionbar [{"text":"South = ","color":"white","bold":true},{"text":"$(south)","color":"white","bold":true}]
+$execute if score @s ts_walls matches 5 run title @s actionbar [{"text":"Up = ","color":"white","bold":true},{"text":"$(up)","color":"white","bold":true}]
+

@@ -1,0 +1,16 @@
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=0] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 0
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=1] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 1
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=2] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 2
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=3] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 3
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=4] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 4
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=5] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 5
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=6] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 6
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=7] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 7
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=8] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 8
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=9] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 9
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=10] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 10
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=11] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 11
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=12] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 12
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=13] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 13
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=14] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 14
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[power=15] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.power set value 15

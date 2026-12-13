@@ -1,0 +1,1 @@
+$data get storage ts_stick:blockstatev3 "$(UUID)"
