@@ -6,6 +6,14 @@
       "version": "3.1",
       "is_copy_mode": true
     },
+    
+      "minecraft:item_name": {
+        "text": "Tweaker Stick (Copy Mode)",
+        "color": "light_purple",
+        "bold": true,
+        "italic": false
+      },
+
     "minecraft:lore": [
         {
             "text": "Copy Mode",

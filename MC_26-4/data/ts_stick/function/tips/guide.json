@@ -5,14 +5,6 @@
     "color": "yellow",
     "bold": true
   },
-  "body": {
-    "type": "minecraft:plain_message",
-    "contents": {
-      "text": "Currently under testing for future updates.",
-      "color": "red",
-      "italic": true
-    }
-  },
   "can_close_with_escape": true,
   "pause": false,
   "exit_action": {
@@ -20,6 +12,45 @@
   },
   "columns": 2,
   "actions": [
+    {
+      "label": "Copy Mode",
+      "width": 100,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": {
+          "type": "minecraft:multi_action",
+          "title": {
+            "text": "Copy Mode guide",
+            "color": "yellow"
+          },
+          "body": [
+            {
+              "type": "minecraft:plain_message",
+              "contents": "1. While holding the TOOL, Type \"/trigger copy_mode\""
+            },
+            {
+              "type": "minecraft:plain_message",
+              "contents": "Left Click to 2. COPY the block properties"
+            },
+            {
+              "type": "minecraft:plain_message",
+              "contents": "3. Right Click to Set Block Properties"
+            }
+          ],
+          "inputs": [],
+          "actions": [
+            {
+              "label": "execute command",
+              "width": 100,
+              "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger copy_mode"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "label": "Usage",
       "width": 100,
