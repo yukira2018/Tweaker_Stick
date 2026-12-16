@@ -17,5 +17,8 @@ execute if data entity @s SelectedItem.components.minecraft:custom_data{rblock_s
 
 
 #check if the suppid setblock function is executed. I have no idea how to do this cleanly.
-execute if score @s execute matches 0 run \
+execute if score @s execute matches 0 if data entity @s SelectedItem.components."minecraft:custom_data".block_state run return run \
 title @s actionbar {text:"ERROR: Invalid Block to SET",color:red}
+
+execute if score @s execute matches 0 run \
+title @s actionbar {text:"ERROR: Copy the block property first",color:red}
