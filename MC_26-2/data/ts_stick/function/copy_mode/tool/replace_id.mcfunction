@@ -1,2 +1,2 @@
 $item modify entity @s weapon.mainhand \
-{type:"minecraft:copy_custom_data",source:{type:"minecraft:storage",source:"ts_stick:pack_data"},ops:[{source:"players.\"$(UUID)\".temp.id",target:"copied_id",op:"replace"}]}
+{function:"minecraft:copy_custom_data",source:{type:"minecraft:storage",source:"ts_stick:pack_data"},ops:[{source:"players.\"$(UUID)\".temp.id",target:"copied_id",op:"replace"}]}

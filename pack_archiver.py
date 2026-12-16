@@ -2,7 +2,7 @@ import os
 import zipfile
 import version_checker
 
-worldfoldername = "Creative"
+worldfoldername = "26_2Test"
 version_name = version_checker.version
 zipfilename = "Tweaker_Stick_" + version_name + ".zip"
 
