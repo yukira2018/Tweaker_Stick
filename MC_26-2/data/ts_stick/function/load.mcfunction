@@ -1,7 +1,7 @@
 scoreboard objectives add setup dummy
 function ts_stick:setup
 
-tellraw @a {text:"Tweaker Stick V3.9 Datapack Loaded",extra:[{text:" | ",color:"white"},{text:"MC 26.2",italic:1b}],color:"yellow"}
+tellraw @a {text:"Tweaker Stick V4 Datapack Loaded",extra:[{text:" | ",color:"white"},{text:"MC 26.2",italic:1b}],color:"yellow"}
 
 
 
