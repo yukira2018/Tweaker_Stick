@@ -1,0 +1,5 @@
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[thickness=tip_merge] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.blockdata append value "thickness=tip_merge"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[thickness=tip] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.blockdata append value "thickness=tip"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[thickness=frustum] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.blockdata append value "thickness=frustum"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[thickness=middle] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.blockdata append value "thickness=middle"
+$execute if block ~ ~ ~ #ts_stick:supported_blocks[thickness=base] run return run data modify storage ts_stick:pack_data players."$(UUID)".temp.blockdata append value "thickness=base"

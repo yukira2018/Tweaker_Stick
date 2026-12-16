@@ -11,3 +11,6 @@ scoreboard players enable @a tweaker_stick_guide
 execute as @a at @s if score @s tweaker_stick_guide matches 1.. run function ts_stick:tips/guide
 
 execute as @a if items entity @s weapon.* stick[custom_data~{data:[{"tool_version":"v3.0"}]}] at @s run function ts_stick:tools/upgrade
+
+scoreboard players enable @a copy_mode
+execute as @a at @s if score @s copy_mode matches 1.. run function ts_stick:copy_mode/tool/check
