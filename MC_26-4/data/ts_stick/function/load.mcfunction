@@ -5,6 +5,5 @@ tellraw @a {text:"Tweaker Stick V3.9 Datapack Loaded",extra:[{text:" | ",color:"
 
 
 
-
 #this will execute 1 per sec, it will delete the player selection view if the player logout while still holding the tool
 schedule function ts_stick:set_check_exe 20t

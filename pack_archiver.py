@@ -2,7 +2,7 @@ import os
 import zipfile
 
 source = r"C:\Users\yukir\OneDrive\Documents\Datapack_dev\Tweaker_Stick"
-destination = r"C:\Users\yukir\AppData\Roaming\.minecraft\saves\1_21_11\datapacks\Tweaker_Stick.zip"
+destination = r"C:\Users\yukir\AppData\Roaming\.minecraft\saves\Creative\datapacks\Tweaker_Stick.zip"
 
 exclude_folders = [".datapack", ".git", "*.py"]
 

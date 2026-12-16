@@ -1,10 +1,6 @@
-execute if data storage ts_stick:pack_data players."$(UUID)".temp.block_state[0] run data modify storage ts_stick:pack_data players."$(UUID)".temp.obj0 set from storage ts_stick:pack_data players."$(UUID)".temp.block_state[0]
-execute if data storage ts_stick:pack_data players."$(UUID)".temp.block_state[1] run data modify storage ts_stick:pack_data players."$(UUID)".temp.obj1 set from storage ts_stick:pack_data players."$(UUID)".temp.block_state[1]
-execute if data storage ts_stick:pack_data players."$(UUID)".temp.block_state[2] run data modify storage ts_stick:pack_data players."$(UUID)".temp.obj2 set from storage ts_stick:pack_data players."$(UUID)".temp.block_state[2]
-execute if data storage ts_stick:pack_data players."$(UUID)".temp.block_state[3] run data modify storage ts_stick:pack_data players."$(UUID)".temp.obj3 set from storage ts_stick:pack_data players."$(UUID)".temp.block_state[3]
-execute if data storage ts_stick:pack_data players."$(UUID)".temp.block_state[4] run data modify storage ts_stick:pack_data players."$(UUID)".temp.obj4 set from storage ts_stick:pack_data players."$(UUID)".temp.block_state[4]
-execute if data storage ts_stick:pack_data players."$(UUID)".temp.block_state[5] run data modify storage ts_stick:pack_data players."$(UUID)".temp.obj5 set from storage ts_stick:pack_data players."$(UUID)".temp.block_state[5]
-execute if data storage ts_stick:pack_data players."$(UUID)".temp.block_state[6] run data modify storage ts_stick:pack_data players."$(UUID)".temp.obj6 set from storage ts_stick:pack_data players."$(UUID)".temp.block_state[6]
-execute if data storage ts_stick:pack_data players."$(UUID)".temp.block_state[7] run data modify storage ts_stick:pack_data players."$(UUID)".temp.obj7 set from storage ts_stick:pack_data players."$(UUID)".temp.block_state[7]
-execute if data storage ts_stick:pack_data players."$(UUID)".temp.block_state[8] run data modify storage ts_stick:pack_data players."$(UUID)".temp.obj8 set from storage ts_stick:pack_data players."$(UUID)".temp.block_state[8]
-execute if data storage ts_stick:pack_data players."$(UUID)".temp.block_state[9] run data modify storage ts_stick:pack_data players."$(UUID)".temp.obj9 set from storage ts_stick:pack_data players."$(UUID)".temp.block_state[9]
+$data modify storage ts_stick:pack_data players."$(UUID)".temp.obj1 set from storage ts_stick:pack_data players."$(UUID)".temp.blockdata[0]
+$data remove storage ts_stick:pack_data players."$(UUID)".temp.blockdata[0]
+
+$execute unless data storage ts_stick:pack_data players."$(UUID)".temp.block_state run return run function ts_stick:copy_mode/select/set_block_state with entity @s
+
+$function ts_stick:copy_mode/select/merge with storage ts_stick:pack_data players."$(UUID)".temp
