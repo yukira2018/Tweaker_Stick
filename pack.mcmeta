@@ -1,7 +1,8 @@
 {
   "pack": {
     "description": [
-      "Debug Stick for Survival Mode use | V4"
+      "Debug Stick for Survival Mode use",
+      "v4"
     ],
     "min_format": 88,
     "max_format": 129

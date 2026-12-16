@@ -37,3 +37,9 @@ scoreboard objectives add ts_sign_rotator dummy
 
 #view block selection
 scoreboard objectives add selection_view trigger
+
+#copy mode
+scoreboard objectives add copy_mode trigger
+
+scoreboard objectives add has_seen_notif dummy
+scoreboard objectives add execute dummy

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "!minecraft:custom_name":{},
+    "minecraft:custom_data": {
+      "tool": "ts_stick",
+      "version": "3.1",
+      "is_copy_mode": true
+    },
+    
+      "minecraft:item_name": {
+        "text": "Tweaker Stick (Copy Mode)",
+        "color": "light_purple",
+        "bold": true,
+        "italic": false
+      },
+
+    "minecraft:lore": [
+        {
+            "text": "Copy Mode",
+            "color": "light_purple",
+            "bold": true,
+            "italic": false
+        },
+      {
+        "text": "Left click to copy blockstate",
+        "color": "white"
+      },
+      {
+        "text": "Right click to set blockstate",
+        "color": "white"
+      },
+      "Tool Version: 3.1"
+    ]
+  }
+}
